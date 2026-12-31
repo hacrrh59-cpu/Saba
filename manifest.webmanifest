@@ -1,0 +1,10 @@
+{
+  "name": "SABA AI",
+  "short_name": "SABA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171030",
+  "theme_color": "#241a48",
+  "description": "SABA AI Hindi assistant app"
+}
